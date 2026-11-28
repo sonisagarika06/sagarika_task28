@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340">
+  <defs>
+    <linearGradient id="forestSky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="55%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#14532d"/>
+    </linearGradient>
+    <linearGradient id="moss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3f6212"/>
+      <stop offset="100%" stop-color="#1a2e05"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="340" fill="url(#forestSky)"/>
+  <circle cx="720" cy="85" r="52" fill="#fde68a" opacity="0.22"/>
+  <path d="M0 245 Q200 185 430 225 T900 205 L900 340 L0 340 Z" fill="url(#moss)"/>
+  <path d="M-20 270 Q260 155 560 220 T920 190" fill="none" stroke="#a8a29e" stroke-width="18" stroke-linecap="round" opacity="0.78"/>
+  <path d="M180 218 L290 135 M290 135 L355 110 M290 135 L260 88 M470 205 L590 118 M590 118 L665 92 M590 118 L555 68" fill="none" stroke="#d6d3d1" stroke-width="7" stroke-linecap="round" opacity="0.65"/>
+  <path d="M40 300 Q240 245 480 285 T900 265 L900 340 L0 340 Z" fill="#0f172a" opacity="0.35"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340">
+  <defs>
+    <linearGradient id="urbanBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="340" fill="url(#urbanBg)"/>
+  <rect x="0" y="255" width="900" height="85" fill="#64748b"/>
+  <line x1="0" y1="255" x2="900" y2="255" stroke="#475569" stroke-width="4"/>
+  <g transform="translate(270,45)">
+    <rect x="35" y="15" width="120" height="140" rx="18" fill="#1e3a3a"/>
+    <rect x="52" y="145" width="38" height="85" rx="8" fill="#e2e8f0"/>
+    <rect x="102" y="145" width="38" height="85" rx="8" fill="#cbd5e1"/>
+    <path d="M145 55 L215 98 L205 114 L138 78 Z" fill="#1e3a3a"/>
+    <circle cx="215" cy="105" r="12" fill="#f1c27d"/>
+  </g>
+  <g transform="translate(565,105) rotate(-18)">
+    <rect x="0" y="0" width="76" height="190" rx="38" fill="#bae6fd" stroke="#0284c7" stroke-width="4"/>
+    <circle cx="38" cy="52" r="14" fill="#ef4444" opacity="0.8"/>
+    <circle cx="38" cy="136" r="14" fill="#0f766e" opacity="0.8"/>
+    <rect x="12" y="34" width="52" height="8" rx="4" fill="#334155"/>
+    <rect x="12" y="148" width="52" height="8" rx="4" fill="#334155"/>
+  </g>
+</svg>
